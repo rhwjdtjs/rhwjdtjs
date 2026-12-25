@@ -22,13 +22,6 @@ MVP1의 기본 플레이 흐름을 통합한 뒤 기능을 확장하고 있습�
 
 [개발 문서와 팀 기여](https://github.com/rhwjdtjs/SINGULARITY-Portfolio) · [구현 상세](https://teamniriz.com/portfoliosecret#singularity)
 
-### NONGJANG · 농장
-
-동물과의 교감, 사냥·채집·정착을 다루는 섬 생존 게임을 1인 개발하고 있습니다. 동물의 상태와 우선순위 판단, 근거리·원거리 생태 처리, 관계와 월드 상태의 저장·복원을 만들고 있습니다.
-
-기획과 요구사항을 정하고 Codex·Claude를 코드 작성과 검토에 활용합니다. 현재는 기능 구현과 통합 단계입니다. 월드·외형·그래픽을 다듬고 있으며 실제 두 PC 멀티플레이와 패키지 검수는 후속 작업입니다.
-
-[공개 개발 문서](https://github.com/rhwjdtjs/NONGJANG_Public) · [구현 상세](https://teamniriz.com/portfoliosecret#nongjang)
 
 ### VELOCORE
 
